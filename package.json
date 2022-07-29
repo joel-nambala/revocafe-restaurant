@@ -4,7 +4,7 @@
   "description": "Website to create awareness about this restaurant",
   "main": "index.js",
   "scripts": {
-    "start": "live-server"
+    "start": "node init && live-server"
   },
   "repository": {
     "type": "git",
